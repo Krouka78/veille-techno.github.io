@@ -1,6 +1,15 @@
 {
-  "miseAJour": "2026-11-30T17:33:45.797Z",
+  "miseAJour": "2026-12-02T00:33:37.187Z",
   "articles": [
+    {
+      "titre": "IBIA urges New York City to preserve opt-in biometric authentication",
+      "lien": "https://www.biometricupdate.com/202612/ibia-urges-new-york-city-to-preserve-opt-in-biometric-authentication",
+      "date": "2026-12-01",
+      "resume": "The International Biometrics + Identity Association ( IBIA ) is stepping up its opposition to proposed New York City legislation that would prohibit businesses from using biometric recognition technologies to identify or verify customers. The association warned that the measure could have consequences extending well be",
+      "source": "Biometric Update",
+      "langue": "en",
+      "collecte": "2026-12-02"
+    },
     {
       "titre": "Cloud « souverain » : en Europe, Google s’en remet à Thales, S3NS et ses partenaires",
       "lien": "https://www.lemagit.fr/actualites/366654876/Cloud-souverain-en-Europe-Google-sen-remet-a-Thales-S3NS-et-ses-partenaires",
