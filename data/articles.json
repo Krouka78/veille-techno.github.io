@@ -1,6 +1,15 @@
 {
-  "miseAJour": "2026-12-02T00:33:37.187Z",
+  "miseAJour": "2026-12-03T05:44:53.400Z",
   "articles": [
+    {
+      "titre": "JAL Achieves Both Stronger Phishing Defense and an Improved Customer Experience with Passkeys",
+      "lien": "https://fidoalliance.org/jal-achieves-both-stronger-phishing-defense-and-an-improved-customer-experience-with-passkeys/",
+      "date": "2026-12-02",
+      "resume": "Overview Japan Airlines Co., Ltd. is a leading full-service airline in Japan. Since its founding in 1951, it has built an extensive domestic and international network as Japan’s gateway to […]",
+      "source": "FIDO Alliance",
+      "langue": "en",
+      "collecte": "2026-12-03"
+    },
     {
       "titre": "IBIA urges New York City to preserve opt-in biometric authentication",
       "lien": "https://www.biometricupdate.com/202612/ibia-urges-new-york-city-to-preserve-opt-in-biometric-authentication",
