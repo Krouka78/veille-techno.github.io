@@ -1,6 +1,33 @@
 {
-  "miseAJour": "2026-12-03T05:44:53.400Z",
+  "miseAJour": "2026-12-04T06:27:32.620Z",
   "articles": [
+    {
+      "titre": "Biometric Update: FIDO is developing a standard for verifying phone number possession",
+      "lien": "https://fidoalliance.org/biometric-update-fido-is-developing-a-standard-for-verifying-phone-number-possession/",
+      "date": "2026-12-03",
+      "resume": "The FIDO Alliance has announced a major new initiative to standardize a Phone Number Possession Verification (PNPV) solution. A release from the organization says it builds on pioneering cryptographic phone […]",
+      "source": "FIDO Alliance",
+      "langue": "en",
+      "collecte": "2026-12-04"
+    },
+    {
+      "titre": "FIDO Alliance Launches Effort to End Industry Reliance on Phishable SMS OTPs",
+      "lien": "https://fidoalliance.org/fido-alliance-launches-effort-to-end-industry-reliance-on-phishable-sms-otps/",
+      "date": "2026-12-03",
+      "resume": "New initiative will develop a carrier-backed cryptographic phone number possession protocol with optional phone number disclosure across iOS, Android and the web Dec 3, 2026 – The FIDO Alliance today […]",
+      "source": "FIDO Alliance",
+      "langue": "en",
+      "collecte": "2026-12-04"
+    },
+    {
+      "titre": "FIDO is developing a standard for verifying phone number possession",
+      "lien": "https://www.biometricupdate.com/202612/fido-is-developing-a-standard-for-verifying-phone-number-possession",
+      "date": "2026-12-03",
+      "resume": "The FIDO Alliance has announced a major new initiative to standardize a Phone Number Possession Verification (PNPV) solution. A release from the organization says it builds on pioneering cryptographic phone number verification concepts from Google and other leading vendor members of the FIDO Alliance, while laying the ",
+      "source": "Biometric Update",
+      "langue": "en",
+      "collecte": "2026-12-04"
+    },
     {
       "titre": "JAL Achieves Both Stronger Phishing Defense and an Improved Customer Experience with Passkeys",
       "lien": "https://fidoalliance.org/jal-achieves-both-stronger-phishing-defense-and-an-improved-customer-experience-with-passkeys/",
