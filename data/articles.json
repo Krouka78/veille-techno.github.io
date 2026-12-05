@@ -1,6 +1,15 @@
 {
-  "miseAJour": "2026-12-04T06:27:32.620Z",
+  "miseAJour": "2026-12-05T14:47:08.914Z",
   "articles": [
+    {
+      "titre": "Security Boulevard: Migrating to FIDO: A Progressive Rollout Model for Banking Authentication",
+      "lien": "https://fidoalliance.org/security-boulevard-migrating-to-fido-a-progressive-rollout-model-for-banking-authentication/",
+      "date": "2026-12-04",
+      "resume": "Summary: Banks can switch to FIDO while retaining their legacy MFA tools for customers and applications that are unable to switch immediately. Risk-based step-up can apply AAL3-capable, hardware-backed authentication to […]",
+      "source": "FIDO Alliance",
+      "langue": "en",
+      "collecte": "2026-12-05"
+    },
     {
       "titre": "Biometric Update: FIDO is developing a standard for verifying phone number possession",
       "lien": "https://fidoalliance.org/biometric-update-fido-is-developing-a-standard-for-verifying-phone-number-possession/",
