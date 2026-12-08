@@ -1,6 +1,15 @@
 {
-  "miseAJour": "2026-12-07T17:41:21.326Z",
+  "miseAJour": "2026-12-08T17:18:22.483Z",
   "articles": [
+    {
+      "titre": "Webinar: MAIRE’s Journey to Passwordless and Phishing-Resistant Authentication, Unifying Digital and Physical Identity",
+      "lien": "https://fidoalliance.org/webinar-maires-journey-to-passwordless-and-phishing-resistant-authentication-unifying-digital-and-physical-identity/",
+      "date": "2026-12-08",
+      "resume": "Identity impersonation, credential theft, and phishing attacks remain among the top cyber threats facing enterprise leaders. To strengthen security across its 12,000 global employees and advance its Zero Trust strategy, […]",
+      "source": "FIDO Alliance",
+      "langue": "en",
+      "collecte": "2026-12-08"
+    },
     {
       "titre": "Wisevoter: FIDO Alliance Pursues Phone Number Verification Standard",
       "lien": "https://fidoalliance.org/wisevoter-fido-alliance-pursues-phone-number-verification-standard/",
