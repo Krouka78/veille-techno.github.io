@@ -1,6 +1,15 @@
 {
-  "miseAJour": "2026-12-09T19:31:40.249Z",
+  "miseAJour": "2026-12-10T21:30:07.067Z",
   "articles": [
+    {
+      "titre": "From Seoul to Hong Kong: Passkeys, Trust, and What Comes Next",
+      "lien": "https://fidoalliance.org/from-seoul-to-hong-kong-passkeys-trust-and-what-comes-next/",
+      "date": "2026-12-10",
+      "resume": "I’ve just returned from ten days in Asia, where we held FIDO Alliance seminars in Seoul, Tokyo and Hong Kong. Each market is at a different point in its journey, […]",
+      "source": "FIDO Alliance",
+      "langue": "en",
+      "collecte": "2026-12-10"
+    },
     {
       "titre": "Webinar: MAIRE’s Journey to Passwordless and Phishing-Resistant Authentication, Unifying Digital and Physical Identity",
       "lien": "https://fidoalliance.org/webinar-maires-journey-to-passwordless-and-phishing-resistant-authentication-unifying-digital-and-physical-identity/",
