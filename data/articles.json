@@ -1,6 +1,15 @@
 {
-  "miseAJour": "2026-12-10T21:30:07.067Z",
+  "miseAJour": "2026-12-11T22:32:17.955Z",
   "articles": [
+    {
+      "titre": "The Paypers: EPI joins FIDO Alliance to shape agentic payment standards",
+      "lien": "https://fidoalliance.org/the-paypers-epi-joins-fido-alliance-to-shape-agentic-payment-standards/",
+      "date": "2026-12-11",
+      "resume": "Announced that the European Payments Initiative has joined the FIDO Alliance as a Sponsor Member to ensure European account-to-account payments and digital wallets are included in open specifications for AI-initiated […]",
+      "source": "FIDO Alliance",
+      "langue": "en",
+      "collecte": "2026-12-11"
+    },
     {
       "titre": "From Seoul to Hong Kong: Passkeys, Trust, and What Comes Next",
       "lien": "https://fidoalliance.org/from-seoul-to-hong-kong-passkeys-trust-and-what-comes-next/",
