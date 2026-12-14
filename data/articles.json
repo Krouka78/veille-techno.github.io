@@ -1,6 +1,15 @@
 {
-  "miseAJour": "2026-12-13T20:29:07.736Z",
+  "miseAJour": "2026-12-14T23:40:35.892Z",
   "articles": [
+    {
+      "titre": "Why Passkeys Remain Essential as Cryptography Evolves",
+      "lien": "https://fidoalliance.org/why-passkeys-remain-essential-as-cryptography-evolves/",
+      "date": "2026-12-14",
+      "resume": "By Nishant Kaushik, CTO, FIDO Alliance Recent announcements about advances in cryptographic research have understandably raised questions about the security of widely used cryptographic algorithms, including P-256, which is used […]",
+      "source": "FIDO Alliance",
+      "langue": "en",
+      "collecte": "2026-12-14"
+    },
     {
       "titre": "The Paypers: EPI joins FIDO Alliance to shape agentic payment standards",
       "lien": "https://fidoalliance.org/the-paypers-epi-joins-fido-alliance-to-shape-agentic-payment-standards/",
