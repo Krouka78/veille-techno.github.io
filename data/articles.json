@@ -1,6 +1,15 @@
 {
-  "miseAJour": "2026-12-14T23:40:35.892Z",
+  "miseAJour": "2026-12-16T01:39:55.032Z",
   "articles": [
+    {
+      "titre": "Spanish researchers explore continuous biometric authentication to protect stolen smartphones",
+      "lien": "https://www.biometricupdate.com/202612/spanish-researchers-explore-continuous-biometric-authentication-to-protect-stolen-smartphones",
+      "date": "2026-12-15",
+      "resume": "Researchers at Universidad Autónoma de Madrid are investigating how behavioral biometrics can detect unauthorized smartphone use after a device has been unlocked, addressing a security gap left by conventional authentication mechanisms. BiDA Lab researchers Ruben Vera-Rodriguez and Marta Robledo-Moreno have collected b",
+      "source": "Biometric Update",
+      "langue": "en",
+      "collecte": "2026-12-16"
+    },
     {
       "titre": "Why Passkeys Remain Essential as Cryptography Evolves",
       "lien": "https://fidoalliance.org/why-passkeys-remain-essential-as-cryptography-evolves/",
